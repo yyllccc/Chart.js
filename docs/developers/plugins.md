@@ -143,7 +143,7 @@ const plugin = {
 
 ## Plugin Core API
 
-Read more about the [existing plugin extension hooks](../api/interfaces/Plugin).
+Read more about the [existing plugin extension hooks](../api/interfaces/Plugin). For a hands-on guide to writing custom plugins with progressive examples, see [Custom plugins](./custom-plugins.md).
 
 ### Chart Initialization
 
