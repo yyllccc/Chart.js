@@ -2,6 +2,10 @@
 
 Plugins are the most efficient way to customize or change the default behavior of a chart. They have been introduced at [version 2.1.0](https://github.com/chartjs/Chart.js/releases/tag/2.1.0) (global plugins only) and extended at [version 2.5.0](https://github.com/chartjs/Chart.js/releases/tag/v2.5.0) (per chart plugins and options).
 
+:::tip
+New to writing plugins? The [Writing Custom Plugins](./custom-plugins.md) guide walks through every lifecycle hook and builds up several interactive examples (highlight-on-click, a custom HTML tooltip, and more).
+:::
+
 ## Using plugins
 
 Plugins can be shared between chart instances:

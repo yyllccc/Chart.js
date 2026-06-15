@@ -377,6 +377,7 @@ export default defineConfig({
             'developers/charts',
             'developers/contributing',
             'developers/plugins',
+            'developers/custom-plugins',
             'developers/publishing',
             ['api/', 'TypeDoc'],
             'developers/updates',
